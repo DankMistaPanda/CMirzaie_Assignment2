@@ -1,0 +1,66 @@
+Sorting algorithm – Bubble sort
+Sorted 100 elements in 96065.0 ms (avg)
+Sorted 500 elements in 128365.0 ms (avg)
+Sorted 1000 elements in 160485.0 ms (avg)
+Sorted 2000 elements in 555340.0 ms (avg)
+Sorted 5000 elements in 3023825.0 ms (avg)
+Sorted 10000 elements in 1.222319E7 ms (avg)
+Sorted 20000 elements in 4.183198E7 ms (avg)
+Sorted 75000 elements in 4.9585904E8 ms (avg)
+Sorted 150000 elements in 1.952896145E9 ms (avg)
+
+Sorting algorithm – Insertion sort
+Sorted 100 elements in 19640.0 ms (avg)
+Sorted 500 elements in 80030.0 ms (avg)
+Sorted 1000 elements in 45320.0 ms (avg)
+Sorted 2000 elements in 117055.0 ms (avg)
+Sorted 5000 elements in 153850.0 ms (avg)
+Sorted 10000 elements in 170160.0 ms (avg)
+Sorted 20000 elements in 465680.0 ms (avg)
+Sorted 75000 elements in 2712505.0 ms (avg)
+Sorted 150000 elements in 7266950.0 ms (avg)
+
+Sorting algorithm – Selection sort
+Sorted 100 elements in 65875.0 ms (avg)
+Sorted 500 elements in 167420.0 ms (avg)
+Sorted 1000 elements in 188815.0 ms (avg)
+Sorted 2000 elements in 574165.0 ms (avg)
+Sorted 5000 elements in 3487050.0 ms (avg)
+Sorted 10000 elements in 1.3438725E7 ms (avg)
+Sorted 20000 elements in 5.238796E7 ms (avg)
+Sorted 75000 elements in 7.20531195E8 ms (avg)
+Sorted 150000 elements in 2.886402675E9 ms (avg)
+
+Sorting algorithm – Shell sort
+Sorted 100 elements in 25900.0 ms (avg)
+Sorted 500 elements in 94760.0 ms (avg)
+Sorted 1000 elements in 39845.0 ms (avg)
+Sorted 2000 elements in 99050.0 ms (avg)
+Sorted 5000 elements in 141940.0 ms (avg)
+Sorted 10000 elements in 282760.0 ms (avg)
+Sorted 20000 elements in 584290.0 ms (avg)
+Sorted 75000 elements in 2332820.0 ms (avg)
+Sorted 150000 elements in 4240380.0 ms (avg)
+
+Sorting algorithm – Quick sort
+Sorted 100 elements in 22745.0 ms (avg)
+Sorted 500 elements in 50155.0 ms (avg)
+Sorted 1000 elements in 75970.0 ms (avg)
+Sorted 2000 elements in 186480.0 ms (avg)
+Sorted 5000 elements in 1452865.0 ms (avg)
+Sorted 10000 elements in 5497390.0 ms (avg)
+Sorted 20000 elements in 2.1738325E7 ms (avg)
+Sorted 75000 elements in 3.0198703E8 ms (avg)
+Sorted 150000 elements in 1.18641968E9 ms (avg)
+
+Sorting algorithm – Merge sort
+Sorted 100 elements in 32425.0 ms (avg)
+Sorted 500 elements in 48455.0 ms (avg)
+Sorted 1000 elements in 102710.0 ms (avg)
+Sorted 2000 elements in 223810.0 ms (avg)
+Sorted 5000 elements in 604215.0 ms (avg)
+Sorted 10000 elements in 980025.0 ms (avg)
+Sorted 20000 elements in 1628325.0 ms (avg)
+Sorted 75000 elements in 4343525.0 ms (avg)
+Sorted 150000 elements in 8816745.0 ms (avg)
+
